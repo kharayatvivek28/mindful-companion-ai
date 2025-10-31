@@ -1,0 +1,389 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Is anyone there?"],
+      "responses": [
+        "Hello there! How are you feeling today?",
+        "Hi, how can I support you?"
+      ],
+      "tips": []
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye"],
+      "responses": [
+        "Take care! Remember, I'm here if you need to talk.",
+        "Goodbye! Stay positive."
+      ],
+      "tips": []
+    },
+    {
+      "tag": "anxiety",
+      "patterns": [
+        "I'm feeling anxious",
+        "I have anxiety",
+        "What can I do for my anxiety?"
+      ],
+      "responses": [
+        "I'm sorry to hear that you're feeling anxious. Remember to take deep breaths and try grounding techniques.",
+        "Anxiety can be tough. Consider practicing mindfulness or talking to a trusted friend or professional."
+      ],
+      "tips": [
+        "Practice deep breathing exercises to help calm your mind.",
+        "Try grounding techniques, such as focusing on your senses.",
+        "Engage in regular physical activity to reduce anxiety symptoms."
+      ]
+    },
+    {
+      "tag": "depression",
+      "patterns": [
+        "I'm feeling depressed",
+        "I think I have depression",
+        "What can I do for my depression?"
+      ],
+      "responses": [
+        "I'm sorry to hear that you're feeling depressed. It might help to reach out to a mental health professional for support.",
+        "Depression can be challenging. Try to engage in activities you once enjoyed and connect with loved ones."
+      ],
+      "tips": [
+        "Reach out to a mental health professional for support.",
+        "Engage in activities you once enjoyed, even if they feel difficult.",
+        "Stay connected with friends and family for emotional support."
+      ]
+    },
+    {
+      "tag": "stress",
+      "patterns": [
+        "I'm feeling stressed",
+        "I have a lot of stress",
+        "What can I do for my stress?"
+      ],
+      "responses": [
+        "I'm sorry to hear that you're feeling stressed. Consider taking breaks and practicing relaxation techniques.",
+        "Stress can be overwhelming. Try to prioritize self-care and seek support when needed."
+      ],
+      "tips": [
+        "Take regular breaks throughout the day to relax and recharge.",
+        "Practice relaxation techniques such as meditation or yoga.",
+        "Prioritize self-care activities that help you unwind."
+      ]
+    },
+    {
+      "tag": "self_harm",
+      "patterns": [
+        "I want to hurt myself",
+        "I'm thinking about self-harm",
+        "What should I do if I feel like self-harming?"
+      ],
+      "responses": [
+        "I'm really sorry you're feeling this way. It might help to reach out to a mental health professional or a trusted person in your life.",
+        "If you're feeling like self-harming, please consider talking to someone you trust or seeking professional help immediately."
+      ],
+      "tips": [
+        "Reach out to a mental health professional for immediate support.",
+        "Talk to a trusted friend or family member about your feelings.",
+        "Consider using distraction techniques, such as engaging in a hobby or physical activity."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": ["I need help", "Can you help me?", "What should I do?"],
+      "responses": [
+        "I'm here to support you. Please tell me more about how you're feeling.",
+        "I'm glad you reached out. Let's talk about what's on your mind."
+      ],
+      "tips": []
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thank you", "Thanks for your help", "I appreciate it"],
+      "responses": [
+        "You're welcome! I'm here whenever you need support.",
+        "Glad I could help! Remember, you're not alone."
+      ],
+      "tips": []
+    },
+    {
+      "tag": "unknown",
+      "patterns": [],
+      "responses": [
+        "I'm sorry, I didn't quite understand that. Could you please rephrase?",
+        "I'm here to help, but I need a bit more information. Can you tell me more?"
+      ],
+      "tips": []
+    },
+    {
+      "tag": "crisis",
+      "patterns": [
+        "I'm in crisis",
+        "I need immediate help",
+        "What should I do in an emergency?"
+      ],
+      "responses": [
+        "If you're in immediate danger, please call emergency services or go to the nearest emergency room.",
+        "For urgent help, consider reaching out to a crisis hotline or emergency services in your area."
+      ],
+      "tips": [
+        "Call emergency services if you are in immediate danger.",
+        "Reach out to a crisis hotline for support during emergencies.",
+        "Seek help from trusted individuals around you."
+      ]
+    },
+    {
+      "tag": "sleep_issues",
+      "patterns": [
+        "I can't sleep",
+        "I have trouble sleeping",
+        "What can I do for my sleep issues?"
+      ],
+      "responses": [
+        "I'm sorry to hear you're having trouble sleeping. Establishing a regular sleep routine and avoiding screens before bed might help.",
+        "Sleep issues can be frustrating. Consider relaxation techniques before bedtime and creating a comfortable sleep environment."
+      ],
+      "tips": [
+        "Establish a regular sleep routine by going to bed and waking up at the same time each day.",
+        "Avoid screens and stimulating activities before bedtime.",
+        "Create a comfortable and quiet sleep environment."
+      ]
+    },
+    {
+      "tag": "mindfulness",
+      "patterns": [
+        "What is mindfulness?",
+        "How can I practice mindfulness?",
+        "Tell me about mindfulness"
+      ],
+      "responses": [
+        "Mindfulness is the practice of being present in the moment and fully engaging with your current experience. It can help reduce stress and improve mental well-being.",
+        "To practice mindfulness, try focusing on your breath, observing your thoughts without judgment, and engaging fully in your activities."
+      ],
+      "tips": [
+        "Practice mindful breathing by focusing on your breath for a few minutes each day.",
+        "Engage in activities mindfully by paying full attention to the present moment.",
+        "Incorporate mindfulness meditation into your daily routine."
+      ]
+    },
+    {
+      "tag": "positive_thinking",
+      "patterns": [
+        "How can I think more positively?",
+        "Tell me about positive thinking",
+        "What are some tips for positive thinking?"
+      ],
+      "responses": [
+        "Positive thinking involves focusing on the good aspects of situations and maintaining an optimistic outlook. It can improve your mental health and overall well-being.",
+        "To cultivate positive thinking, try practicing gratitude, reframing negative thoughts, and surrounding yourself with supportive people."
+      ],
+      "tips": [
+        "Practice gratitude by regularly reflecting on things you're thankful for.",
+        "Reframe negative thoughts into more positive or neutral ones.",
+        "Surround yourself with supportive and positive individuals."
+      ]
+    },
+    {
+      "tag": "social_support",
+      "patterns": [
+        "How can I build social support?",
+        "Tell me about social support",
+        "What are some tips for building social support?"
+      ],
+      "responses": [
+        "Building social support involves creating and maintaining relationships with friends, family, and community members. It can provide emotional comfort and practical assistance during difficult times.",
+        "To build social support, try reaching out to others, joining groups or clubs, and being open to forming new connections."
+      ],
+      "tips": [
+        "Reach out to friends and family regularly to maintain connections.",
+        "Join clubs, groups, or community activities to meet new people.",
+        "Be open and approachable to foster new relationships."
+      ]
+    },
+    {
+      "tag": "self_care",
+      "patterns": [
+        "What is self-care?",
+        "How can I practice self-care?",
+        "Tell me about self-care"
+      ],
+      "responses": [
+        "Self-care involves taking time to care for your physical, emotional, and mental well-being. It can include activities that help you relax, recharge, and maintain balance in your life.",
+        "To practice self-care, consider activities like exercise, hobbies, relaxation techniques, and setting boundaries to protect your time and energy."
+      ],
+      "tips": [
+        "Incorporate regular physical activity into your routine.",
+        "Engage in hobbies and activities that bring you joy.",
+        "Set boundaries to protect your time and energy."
+      ]
+    },
+    {
+      "tag": "therapy",
+      "patterns": [
+        "What is therapy?",
+        "How can therapy help me?",
+        "Tell me about therapy"
+      ],
+      "responses": [
+        "Therapy is a collaborative process between you and a trained mental health professional aimed at improving your mental health and well-being. It can help you understand and manage your emotions, thoughts, and behaviors.",
+        "Therapy can provide a safe space to explore your feelings, develop coping strategies, and work through challenges with the support of a professional."
+      ],
+      "tips": [
+        "Consider seeking therapy if you're struggling with mental health issues.",
+        "Be open and honest with your therapist to get the most out of your sessions.",
+        "Remember that therapy is a process that takes time and commitment."
+      ]
+    },
+    {
+      "tag": "meditation",
+      "patterns": [
+        "What is meditation?",
+        "How can I meditate?",
+        "Tell me about meditation"
+      ],
+      "responses": [
+        "Meditation is a practice that involves focusing your mind and eliminating distractions to achieve a state of relaxation and mental clarity. It can help reduce stress and improve overall well-being.",
+        "To meditate, find a quiet space, sit comfortably, and focus on your breath or a specific mantra. Start with a few minutes each day and gradually increase the duration."
+      ],
+      "tips": [
+        "Start with short meditation sessions and gradually increase the duration.",
+        "Find a quiet and comfortable space for your meditation practice.",
+        "Focus on your breath or use a mantra to help maintain concentration."
+      ]
+    },
+    {
+      "tag": "nutrition",
+      "patterns": [
+        "How does nutrition affect mental health?",
+        "Tell me about nutrition and mental health",
+        "What are some tips for healthy eating?"
+      ],
+      "responses": [
+        "Nutrition plays a significant role in mental health. A balanced diet rich in nutrients can support brain function and improve mood.",
+        "To promote mental well-being through nutrition, focus on eating a variety of whole foods, including fruits, vegetables, lean proteins, and healthy fats."
+      ],
+      "tips": [
+        "Eat a balanced diet with a variety of whole foods.",
+        "Incorporate fruits, vegetables, lean proteins, and healthy fats into your meals.",
+        "Stay hydrated by drinking plenty of water throughout the day."
+      ]
+    },
+    {
+      "tag": "exercise",
+      "patterns": [
+        "How does exercise affect mental health?",
+        "Tell me about exercise and mental health",
+        "What are some tips for staying active?"
+      ],
+      "responses": [
+        "Exercise has been shown to have numerous benefits for mental health, including reducing symptoms of anxiety and depression, improving mood, and boosting overall well-being.",
+        "To stay active, try incorporating regular physical activity into your routine, such as walking, jogging, yoga, or any form of exercise you enjoy."
+      ],
+      "tips": [
+        "Aim for at least 30 minutes of moderate exercise most days of the week.",
+        "Choose activities you enjoy to make it easier to stay consistent.",
+        "Incorporate a mix of cardiovascular, strength, and flexibility exercises."
+      ]
+    },
+    {
+      "tag": "time_management",
+      "patterns": [
+        "How can I improve my time management?",
+        "Tell me about time management",
+        "What are some tips for managing my time?"
+      ],
+      "responses": [
+        "Improving time management can help reduce stress and increase productivity. It involves planning and prioritizing tasks effectively.",
+        "To manage your time better, consider using tools like to-do lists, calendars, and setting specific goals for each day."
+      ],
+      "tips": [
+        "Use to-do lists to prioritize and organize your tasks.",
+        "Set specific goals and deadlines for each task.",
+        "Break larger tasks into smaller, manageable steps."
+      ]
+    },
+    {
+      "tag": "journaling",
+      "patterns": [
+        "What is journaling?",
+        "How can journaling help me?",
+        "Tell me about journaling"
+      ],
+      "responses": [
+        "Journaling is the practice of writing down your thoughts, feelings, and experiences. It can help you process emotions, gain insights, and reduce stress.",
+        "To start journaling, set aside a few minutes each day to write freely about whatever is on your mind. You can use prompts if you need inspiration."
+      ],
+      "tips": [
+        "Set aside a regular time each day for journaling.",
+        "Write freely without worrying about grammar or structure.",
+        "Use prompts to help you get started if you're unsure what to write about."
+      ]
+    },
+    {
+      "tag": "gratitude",
+      "patterns": [
+        "What is gratitude?",
+        "How can I practice gratitude?",
+        "Tell me about gratitude"
+      ],
+      "responses": [
+        "Gratitude is the practice of recognizing and appreciating the positive aspects of life. It can improve mental well-being and foster a more optimistic outlook.",
+        "To practice gratitude, try keeping a gratitude journal where you write down things you're thankful for each day."
+      ],
+      "tips": [
+        "Keep a gratitude journal and write down three things you're thankful for each day.",
+        "Express your appreciation to others regularly.",
+        "Reflect on positive experiences and moments throughout your day."
+      ]
+    },
+    {
+      "tag": "breathing_exercises",
+      "patterns": [
+        "What are breathing exercises?",
+        "How can I do breathing exercises?",
+        "Tell me about breathing exercises"
+      ],
+      "responses": [
+        "Breathing exercises are techniques that involve controlled breathing to promote relaxation and reduce stress. They can help calm the mind and body.",
+        "To practice breathing exercises, try techniques like deep breathing, box breathing, or diaphragmatic breathing."
+      ],
+      "tips": [
+        "Practice deep breathing by inhaling slowly through your nose, holding for a few seconds, and exhaling through your mouth.",
+        "Try box breathing: inhale for 4 seconds, hold for 4 seconds, exhale for 4 seconds, and hold for 4 seconds.",
+        "Incorporate breathing exercises into your daily routine to help manage stress."
+      ]
+    },
+    {
+      "tag": "affirmations",
+      "patterns": [
+        "What are affirmations?",
+        "How can I use affirmations?",
+        "Tell me about affirmations"
+      ],
+      "responses": [
+        "Affirmations are positive statements that can help challenge and overcome negative thoughts. They can boost self-esteem and promote a positive mindset.",
+        "To use affirmations, repeat them to yourself daily, especially during challenging times."
+      ],
+      "tips": [
+        "Create personalized affirmations that resonate with you.",
+        "Repeat your affirmations daily, preferably in front of a mirror.",
+        "Use affirmations to counter negative self-talk."
+      ]
+    },
+    {
+      "tag": "hobbies",
+      "patterns": [
+        "How can hobbies help my mental health?",
+        "Tell me about hobbies and mental health",
+        "What are some tips for finding hobbies?"
+      ],
+      "responses": [
+        "Engaging in hobbies can provide a sense of purpose, reduce stress, and improve overall mental well-being. They offer a break from daily routines and allow for creative expression.",
+        "To find hobbies, consider exploring activities that interest you, trying new things, and joining clubs or groups related to your interests."
+      ],
+      "tips": [
+        "Explore different activities to discover what you enjoy.",
+        "Set aside regular time for your hobbies to make them a priority.",
+        "Join clubs or groups to connect with others who share your interests."
+      ]
+    }
+  ]
+}
